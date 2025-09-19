@@ -1,0 +1,65 @@
+{
+	"info": {
+		"_postman_id": "32b8b2f3-231e-4990-9852-49efe6fa7304",
+		"name": "api-feriados",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24570580",
+		"_collection_link": "https://bold-firefly-826712.postman.co/workspace/rocket~2ced176c-2b53-4ff0-9112-5d438ec39978/collection/24570580-32b8b2f3-231e-4990-9852-49efe6fa7304?action=share&source=collection_link&creator=24570580"
+	},
+	"item": [
+		{
+			"name": "feriado",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/feriados/verificar?data=2025-12-25",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"feriados",
+						"verificar"
+					],
+					"query": [
+						{
+							"key": "data",
+							"value": "2025-12-25"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "dia normal",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8081/api/feriados/verificar?data=2025-12-26",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"feriados",
+						"verificar"
+					],
+					"query": [
+						{
+							"key": "data",
+							"value": "2025-12-26"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
